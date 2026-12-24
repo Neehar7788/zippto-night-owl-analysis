@@ -1,0 +1,13 @@
+sql_file,result,status
+q01_delivered_orders.sql,"[{""cleaned_delivered_orders"":316981}]",PASS
+q02_city_net_gmv.sql,"[{""city_clean"":""Bengaluru"",""net_gmv"":32123771.7399999984},{""city_clean"":""Mumbai"",""net_gmv"":29164027.4899999984},{""city_clean"":""Gurugram"",""net_gmv"":17017372.6600000001},{""city_clean"":""Hyderabad"",""net_gmv"":16815852.5199999996}]",PASS
+q03_night_share.sql,"[{""night_share_pct"":16.8903906151}]",PASS
+q04_average_order_value.sql,"[{""band"":""Day"",""avg_order_value"":575.3007707279},{""band"":""Night"",""avg_order_value"":475.0759724636}]",PASS
+q05_on_time_delivery.sql,"[{""band"":""Day"",""on_time_pct"":66.5840161238},{""band"":""Night"",""on_time_pct"":80.3121698531}]",PASS
+q06_contribution_margin.sql,"[{""band"":""Day"",""contribution_margin_per_order"":94.8829263431},{""band"":""Night"",""contribution_margin_per_order"":-24.3633251951}]",PASS
+q07_city_night_margin.sql,"[{""city_clean"":""Hyderabad"",""cm_per_night_order"":-54.673071804}]",PASS
+q08_night_repeat_rate.sql,"[{""night_repeat_pct"":85.7158786798}]",PASS
+q09_refund_rate.sql,"[{""band"":""Day"",""refund_rate_pct"":1.8103980846},{""band"":""Night"",""refund_rate_pct"":2.7187524107}]",PASS
+q10_duplicate_rows.sql,"[{""duplicate_rows_removed"":3702}]",PASS
+q11_timestamp_audit.sql,"[{""utc_stamped_raw_rows"":102224}]",PASS
+q12_experiment.sql,"[{""experiment_group"":""control"",""assigned_users"":20902,""night_orders"":13589.0,""night_orders_per_assigned_user"":0.6501291742},{""experiment_group"":""free_delivery"",""assigned_users"":21098,""night_orders"":15754.0,""night_orders_per_assigned_user"":0.7467058489}]",PASS

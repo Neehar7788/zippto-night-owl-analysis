@@ -1,0 +1,20 @@
+issue,raw_rows_affected,cleaning_action,rows_removed,rows_retained
+Duplicate order IDs / extra rows,3702,Keep one row per order_id; normalized timestamps are identical across duplicate copies,3702,336547
+Exact duplicate records (subset of duplicate IDs),1133,Diagnostic subset only; included in order_id dedup and not counted separately,0,340249
+City alias/case rows,102359,Map documented aliases to canonical city names,0,340249
+UTC timestamp rows,102224,Convert Z timestamps from UTC to Asia/Kolkata,0,340249
+Test orders,917,Exclude from KPI delivered base,917,339332
+Refund transaction rows,10128,Keep as refund ledger; link parent ID and absolute GMV,0,10005
+Non-delivered rows,18921,Exclude from delivered-order KPI base,18921,316981
+Invalid timestamp rows,0,Flag; exclude from date/hour metrics,0,340249
+Unmatched refund rows,0,Keep in exception ledger; do not assign to unrelated orders,0,10005
+Missing customer foreign key,917,"All are synthetic test rows with C_TEST_QA; exclude test rows, no production orphan remains",917,339332
+Missing delivered duration,18921,"Missing only on non-delivered/refund statuses; do not impute, exclude from delivery-time KPI",0,316981
+Delivered discount exceeds GMV,163,All occur in test orders; exclude test orders from business KPIs,163,316981
+Invalid status values,0,Flag unexpected status; accepted statuses are DELIVERED/REFUNDED/CANCELLED,0,340249
+Unmapped city values,0,Map documented aliases; flag any city outside the canonical city map,0,340249
+Invalid delivered GMV/price,0,Exclude invalid delivered GMV from metrics; no invalid delivered GMV found after test exclusion,0,316981
+Impossible delivery duration (<0 or >240 min),0,Flag and exclude from delivery-time metric if present,0,316981
+Missing customer key,0,Flag missing customer key; no missing customer keys found,0,340249
+Missing store key,0,Flag missing store key; no missing store keys found,0,340249
+Missing rider on delivered row,0,Flag missing rider key on delivered order,0,316981

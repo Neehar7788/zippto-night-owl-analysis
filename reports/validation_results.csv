@@ -1,0 +1,15 @@
+check,status
+unique_order_id,PASS
+delivered_only,PASS
+test_excluded,PASS
+timezone_present,PASS
+launch_cutoff,PASS
+night_hours_correct,PASS
+day_hours_correct,PASS
+store_cost_reconciles,PASS
+delivered_count_reconciles,PASS
+refund_nonnegative,PASS
+financial_cm_reconciles,PASS
+customer_fk_orphans_are_test_only,PASS
+delivered_duration_complete,PASS
+valid_status_domain,PASS
